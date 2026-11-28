@@ -5,4 +5,17 @@
     <string name="loaded_ok">Loaded</string>
     <string name="loaded_fail">Failed: %1$s (showing local fallback)</string>
     <string name="no_asset">No assets/default.txt found. Add a file or set TEXT_URL in app/build.gradle.kts</string>
+
+    <string name="notif_channel">Background</string>
+    <string name="notif_channel_desc">Keeps the app running while you use other apps</string>
+    <string name="notif_title">App running in background</string>
+    <string name="notif_body">Tap to open</string>
+
+    <string name="keepalive_title">Background chalu rakhein?</string>
+    <string name="keepalive_message">Android 2–3 minute baad app band kar deta hai. Foreground service se app zyada der tak chalegi (notification dikhegi — ye Android ka rule hai).</string>
+    <string name="keepalive_enable">Haan, chalu rakho</string>
+
+    <string name="battery_title">Battery setting</string>
+    <string name="battery_message">MI/Samsung/Vivo par \"Unrestricted\" / \"No restrictions\" choose karo, warna phir bhi kill ho sakta hai.</string>
+    <string name="battery_open">Setting kholo</string>
 </resources>

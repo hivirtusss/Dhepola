@@ -8,6 +8,24 @@ WebView shell (jaise Virtus **structure**), lekin **bina** Firebase clients, ban
 2. Fail ho to `assets/default.txt`.
 3. **📂 Local TXT** — phone se koi bhi text file padho (sirf display).
 4. **🔄 Reload** — dubara URL se fetch.
+5. **Background keep-alive** — Foreground Service + boot + 15 min WorkManager watchdog (user-visible notification).
+
+## 2–3 min baad band ho jata hai?
+
+Android battery killer ko **APK ke andar** fix kiya gaya — alag chhupi zip nahi chahiye:
+
+- `KeepAliveService` (foreground, `START_STICKY`, `stopWithTask="false"`)
+- `BootReceiver` (reboot ke baad, agar user ne once enable kiya)
+- Pehli baar open par battery unrestricted prompt
+
+Setup zip (APK + Hindi guide):
+
+```bash
+./gradlew assembleDebug
+chmod +x packaging/make-setup-zip.sh
+./packaging/make-setup-zip.sh
+# → packaging/out/app-background-setup.zip
+```
 
 ## Virtus jaisa nahi
 
